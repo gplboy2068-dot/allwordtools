@@ -12504,5 +12504,108 @@
       "omw iphone atalho",
       "frases automáticas iphone"
     ]
+  },
+  "daily-word-groups": {
+    "examples": [
+      {
+        "input": "APPLE · WHISK · NOTE · MANGO …",
+        "note": "NOTE, TEXT, HAND e SKETCH aceitam todos BOOK na sequência — o grupo de jogo de palavras costuma ser o último a cair.",
+        "output": "Frutas / Utensílios de cozinha / Palavras antes de BOOK"
+      },
+      {
+        "input": "Palpite: BANANA, GRAPE, PEACH, BED",
+        "note": "BED pertence ao lado de CLASS, NEWS e LIVING, antes de ROOM. Uma troca conserta os dois grupos.",
+        "output": "“Quase — 3 destas pertencem ao mesmo grupo.”"
+      },
+      {
+        "input": "Dica usada (−75 pontos)",
+        "note": "GHOST, HONEST, HOUR e RHYME — a pista aponta para o truque sem dizer as palavras.",
+        "output": "“Tem um H que você nunca ouve”"
+      }
+    ],
+    "eyebrow": "Quizzes de Palavras e Aprendizado",
+    "faqs": [
+      {
+        "answer": "Cada desafio esconde três grupos de quatro entre doze palavras. Você escolhe quatro palavras e envia; os grupos certos ficam travados com a categoria, e quatro erros encerram a rodada. Um novo desafio diário chega à meia-noite UTC.",
+        "question": "Como funciona o Grupos de Palavras do Dia?"
+      },
+      {
+        "answer": "Sim. O tabuleiro diário é calculado a partir da data UTC, então todos os jogadores veem as mesmas doze palavras, na mesma ordem, no mesmo dia. É isso que torna justo comparar pontuações e sequências.",
+        "question": "O desafio diário é o mesmo para todo mundo?"
+      },
+      {
+        "answer": "Uma dica revela uma pista suave para um grupo ainda não resolvido — ela aponta para a ideia sem dizer as palavras. Cada dica custa 75 pontos e você pode revelar, no máximo, uma pista por grupo.",
+        "question": "O que acontece se eu usar uma dica?"
+      },
+      {
+        "answer": "Claro. O modo de prática distribui desafios aleatórios do mesmo banco escrito à mão, sem limite diário. Os jogos de prática contam para os jogos jogados, mas só o desafio diário mexe na sua sequência.",
+        "question": "Posso jogar mais de um desafio por dia?"
+      },
+      {
+        "answer": "Não. Sua sequência, sua melhor sequência, seu histórico de vitórias e o progresso de hoje ficam salvos no navegador. O jogo é grátis, funciona no celular e nunca pede para você se cadastrar.",
+        "question": "Preciso de uma conta para manter minha sequência?"
+      }
+    ],
+    "heading": "Grupos de Palavras do Dia",
+    "howToSteps": [
+      {
+        "detail": "Procure primeiro as famílias óbvias e depois os truques de ortografia — letras mudas, palíndromos ou palavras que se juntam à mesma palavra parceira.",
+        "title": "Observe as doze palavras"
+      },
+      {
+        "detail": "Toque em quatro palavras e aperte Enviar. Um grupo certo fica travado; um palpite errado custa um dos seus quatro erros.",
+        "title": "Escolha quatro e envie"
+      },
+      {
+        "detail": "“3 destas pertencem ao mesmo grupo” significa que você está a uma troca de distância. Embaralhe o tabuleiro quando a disposição começar a esconder os padrões de você.",
+        "title": "Aproveite o retorno do jogo"
+      },
+      {
+        "detail": "Resolva o desafio diário para prolongar a sequência, copie o resultado para compartilhar e continue no modo de prática ilimitado.",
+        "title": "Proteja sua sequência"
+      }
+    ],
+    "howToTitle": "Como jogar Grupos de Palavras do Dia",
+    "intro": [
+      "Grupos de Palavras do Dia é o nosso jogo de palavras diário, pensado para uma pausa para o café, não para a noite inteira. Cada tabuleiro mostra doze palavras que, em segredo, pertencem a três grupos de quatro. Alguns grupos são amigáveis — frutas tropicais, por exemplo — enquanto outros se escondem na própria ortografia, como palavras que podem vir depois de FIRE ou palavras com um K mudo.",
+      "Toque em quatro palavras que você acredita que pertencem ao mesmo grupo e envie. Se acertar, o grupo fica travado e a categoria é revelada. Se três das quatro estavam certas, o jogo avisa você, porque essa pequena pista muitas vezes é a diferença entre um desafio justo e um frustrante. Quatro erros encerram a rodada, e o botão de dica revela uma pista suave para um grupo, ao custo de 75 pontos.",
+      "O desafio diário muda à meia-noite UTC, então jogadores do mundo todo resolvem o mesmo tabuleiro no mesmo dia e os resultados continuam comparáveis. Sua sequência, sua melhor sequência e seu histórico de vitórias ficam salvos no navegador, e o progresso sobrevive mesmo se você fechar a aba. Quando o desafio de hoje terminar, o modo de prática distribui desafios novos do mesmo banco escrito à mão, pelo tempo que você quiser."
+    ],
+    "keywords": [
+      "grupos de palavras do dia",
+      "jogo de agrupar palavras",
+      "desafio de palavras diário",
+      "jogo de categorias de palavras",
+      "descobrir grupos de palavras",
+      "jogo de palavras grátis diário"
+    ],
+    "metaDescription": "Jogue Grupos de Palavras do Dia grátis: 12 palavras escondem 3 grupos secretos de 4. Descubra as ligações ocultas antes de esgotar os erros, mantenha sua sequência diária e pratique sem limites. Sem cadastro.",
+    "metaTitle": "Grupos de Palavras do Dia — Jogo de Palavras Diário e Grátis | AllWordTools",
+    "name": "Grupos de Palavras do Dia",
+    "searchIntent": "Os jogadores querem um jogo de palavras diário e grátis em que organizam doze palavras em três grupos ocultos de quatro, com dicas, sequência diária e prática ilimitada, sem criar uma conta.",
+    "sections": [
+      {
+        "heading": "O que faz um bom jogo de grupos",
+        "paragraphs": [
+          "A parte difícil de escrever esses desafios não é encontrar categorias — é garantir que cada palavra tenha exatamente um lugar. Uma palavra como ORANGE pode ser uma fruta ou uma cor, então ela nunca aparece em um tabuleiro que contenha as duas ideias. Todos os desafios do banco foram conferidos com essa pergunta em mente e depois validados por script quanto à estrutura, às duplicidades e à consistência ortográfica.",
+          "A dificuldade vem da mistura, não de curiosidades obscuras. Um tabuleiro típico junta duas categorias do dia a dia a um grupo de jogo de palavras: palavras que podem vir depois de BUTTER, palavras terminadas em NESS ou palíndromos que se leem do mesmo jeito de trás para frente. As categorias evitam depender da cultura pop de um único país, então o desafio continua justo quer você jogue em São Paulo, em Lisboa ou em Maputo."
+        ]
+      },
+      {
+        "heading": "Pontuação, dicas e sequências",
+        "paragraphs": [
+          "Um desafio resolvido começa em 1.000 pontos. Cada erro custa 100, cada dica custa 75, e uma resolução lenta gera uma pequena penalidade de tempo, com um teto para que jogadores cuidadosos não sejam punidos por pensar. Perder também rende pontos por cada grupo encontrado, e a tela de resultados sempre mostra a solução completa — ver como tudo se encaixava é metade do prazer.",
+          "Tudo funciona no seu aparelho. Não há conta, nem servidor de ranking, nem rastreamento dos seus palpites; sua sequência e suas estatísticas moram no armazenamento local do navegador. O botão de compartilhar apenas copia uma pequena grade de emojis dos seus palpites, mais a pontuação, pronta para colar em qualquer conversa."
+        ]
+      }
+    ],
+    "subheading": "Doze palavras, três grupos ocultos de quatro e apenas quatro erros permitidos. Todo mundo recebe o mesmo desafio diário — encontre as ligações, proteja sua sequência e compartilhe o resultado.",
+    "tips": [
+      "Encontre cedo o grupo de jogo de palavras: teste se as palavras estranhas que sobraram compartilham uma parceira, como FIRE, BOOK ou ROOM.",
+      "Quando três palavras pertencem claramente ao mesmo grupo, procure a quarta entre as que parecem não pertencer a lugar nenhum.",
+      "Embaralhe com frequência. Palavras lado a lado parecem relacionadas, mesmo quando não estão.",
+      "Guarde as dicas para o grupo final — uma pista vale mais quando só restam oito palavras.",
+      "Aqueça com um desafio de prática antes do diário, se a sua sequência for importante para você."
+    ]
   }
 }

@@ -12524,5 +12524,108 @@
       "crear atajos en iphone",
       "reemplazo de texto ios"
     ]
+  },
+  "daily-word-groups": {
+    "examples": [
+      {
+        "input": "APPLE · WHISK · NOTE · MANGO …",
+        "output": "Frutas / Utensilios de cocina / Palabras antes de BOOK",
+        "note": "NOTE, TEXT, HAND y SKETCH llevan todas BOOK detrás: el grupo de juego de palabras suele ser el último en caer."
+      },
+      {
+        "input": "Intento: BANANA, GRAPE, PEACH, BED",
+        "output": "\"Casi — 3 de estas van juntas.\"",
+        "note": "BED va con CLASS, NEWS y LIVING antes de ROOM. Un solo cambio arregla los dos grupos."
+      },
+      {
+        "input": "Pista usada (−75 puntos)",
+        "output": "\"Hay una H que nunca se escucha\"",
+        "note": "GHOST, HONEST, HOUR y RHYME: la pista apunta al truco sin nombrar las palabras."
+      }
+    ],
+    "eyebrow": "Cuestionarios de palabras y aprendizaje",
+    "faqs": [
+      {
+        "question": "¿Cómo funciona Grupos de Palabras del Día?",
+        "answer": "Cada puzle esconde tres grupos de cuatro entre doce palabras. Eliges cuatro palabras y las envías; los grupos correctos quedan fijados con su categoría, y cuatro errores terminan la ronda. Un nuevo puzle diario llega a medianoche UTC."
+      },
+      {
+        "question": "¿El puzle diario es el mismo para todo el mundo?",
+        "answer": "Sí. El tablero diario se calcula a partir de la fecha UTC, así que cada jugador ve las mismas doce palabras en el mismo orden el mismo día. Eso hace que las puntuaciones y las rachas se puedan comparar con justicia."
+      },
+      {
+        "question": "¿Qué pasa si uso una pista?",
+        "answer": "Una pista revela una pequeña ayuda para un grupo sin resolver: apunta a la idea sin nombrar las palabras. Cada pista cuesta 75 puntos, y puedes revelar como máximo una pista por grupo."
+      },
+      {
+        "question": "¿Puedo jugar más de un puzle al día?",
+        "answer": "Claro que sí. El modo de práctica reparte puzles al azar de la misma colección escrita a mano, sin límite diario. Las partidas de práctica cuentan en tus partidas jugadas, pero solo el puzle diario mueve tu racha."
+      },
+      {
+        "question": "¿Necesito una cuenta para guardar mi racha?",
+        "answer": "No. Tu racha, tu mejor racha, tu historial de victorias y el progreso de hoy se guardan en tu navegador. El juego es gratis, funciona en el teléfono y nunca te pide registrarte."
+      }
+    ],
+    "heading": "Grupos de Palabras del Día",
+    "howToSteps": [
+      {
+        "title": "Revisa las doce palabras",
+        "detail": "Busca primero las familias evidentes y luego los trucos de ortografía: letras mudas, palíndromos o palabras que se unen a la misma palabra compañera."
+      },
+      {
+        "title": "Elige cuatro y envíalas",
+        "detail": "Toca cuatro palabras y pulsa Enviar. Un grupo correcto queda fijado; un intento equivocado te cuesta uno de tus cuatro errores."
+      },
+      {
+        "title": "Aprovecha los avisos",
+        "detail": "«3 de estas van juntas» significa que estás a un solo cambio de lograrlo. Mezcla el tablero cuando la disposición empiece a esconderte los patrones."
+      },
+      {
+        "title": "Protege la racha",
+        "detail": "Resuelve el puzle diario para alargar tu racha, copia tu resultado para compartirlo y sigue luego con el modo de práctica ilimitado."
+      }
+    ],
+    "howToTitle": "Cómo jugar a Grupos de Palabras del Día",
+    "intro": [
+      "Grupos de Palabras del Día es nuestro propio puzle diario de palabras, pensado para una pausa con café y no para ocuparte toda la tarde. Cada tablero muestra doce palabras que, en secreto, pertenecen a tres grupos de cuatro. Algunos grupos son amables —frutas tropicales, por ejemplo—, mientras que otros se esconden en la propia ortografía, como palabras que pueden ir todas detrás de FIRE o palabras con una K muda.",
+      "Toca cuatro palabras que creas que van juntas y envíalas. Si aciertas, el grupo queda fijado y se revela su categoría. Si tres de tus cuatro eran correctas, el juego te lo dice, porque esa única pista suele ser la diferencia entre un puzle justo y uno frustrante. Cuatro errores terminan la ronda, y un botón de pista revelará una pequeña ayuda para un grupo a cambio de 75 puntos.",
+      "El puzle diario cambia a medianoche UTC, así que jugadores de todas partes resuelven el mismo tablero el mismo día y los resultados se pueden comparar. Tu racha, tu mejor racha y tu historial de victorias se guardan en tu navegador, y el progreso sobrevive aunque cierres la pestaña. Cuando termines el puzle de hoy, el modo de práctica reparte puzles nuevos de la misma colección escrita a mano durante todo el tiempo que quieras."
+    ],
+    "keywords": [
+      "grupos de palabras del día",
+      "juego de agrupar palabras",
+      "puzle diario de palabras",
+      "juego de categorías de palabras",
+      "acertijo diario de palabras",
+      "juego de palabras diario gratis"
+    ],
+    "metaDescription": "Juega gratis a Grupos de Palabras del Día: 12 palabras esconden 3 grupos secretos de 4. Encuentra los vínculos ocultos antes de quedarte sin errores, mantén tu racha diaria y practica sin límite. Sin registrarte.",
+    "metaTitle": "Grupos de Palabras del Día — Juego diario de palabras gratis | AllWordTools",
+    "name": "Grupos de Palabras del Día",
+    "searchIntent": "Los jugadores buscan un puzle diario de palabras gratuito en el que ordenan doce palabras en tres grupos ocultos de cuatro, con pistas, una racha diaria y práctica ilimitada, sin crear una cuenta.",
+    "sections": [
+      {
+        "heading": "Qué hace bueno a un puzle de grupos",
+        "paragraphs": [
+          "Lo difícil al escribir estos puzles no es encontrar categorías, sino asegurarse de que cada palabra tenga exactamente un lugar. Una palabra como ORANGE puede ser una fruta o un color, así que nunca aparece en un tablero que contenga ambas ideas. Cada puzle de la colección se revisó con esa pregunta en mente y después se validó con un programa que comprueba la estructura, los duplicados y la coherencia de la ortografía.",
+          "La dificultad viene de la mezcla, no de datos curiosos y oscuros. Un tablero típico combina dos categorías cotidianas con un grupo de juego de palabras: palabras que pueden ir detrás de BUTTER, palabras que terminan en NESS o palíndromos que se leen igual al revés. Las categorías evitan apoyarse en la cultura popular de un solo país, así que el puzle sigue siendo justo juegues en Bombay, en Manchester o en Melbourne."
+        ]
+      },
+      {
+        "heading": "Puntuación, pistas y rachas",
+        "paragraphs": [
+          "Un puzle resuelto empieza en 1,000 puntos. Cada error cuesta 100, cada pista cuesta 75 y una solución lenta devuelve una pequeña penalización por tiempo, con un límite para que los jugadores cuidadosos no salgan castigados por pensar. Perder también da puntos por cada grupo que hayas encontrado, y la pantalla de resultados siempre muestra la solución completa: ver cómo encajaba todo es la mitad del placer.",
+          "Todo funciona en tu dispositivo. No hay cuenta, ni servidor de clasificaciones, ni seguimiento de tus intentos; tu racha y tus estadísticas viven en el almacenamiento local de tu navegador. El botón de compartir simplemente copia una pequeña cuadrícula de emojis con tus intentos y tu puntuación, lista para pegar en cualquier chat."
+        ]
+      }
+    ],
+    "subheading": "Doce palabras, tres grupos ocultos de cuatro y solo cuatro errores permitidos. Todo el mundo recibe el mismo puzle diario: encuentra los vínculos, protege tu racha y comparte tu resultado.",
+    "tips": [
+      "Encuentra pronto el grupo de juego de palabras: comprueba si las palabras sueltas que sobran comparten una compañera, como FIRE, BOOK o ROOM.",
+      "Cuando tres palabras vayan claramente juntas, busca la cuarta entre las palabras que parecen no encajar en ninguna parte.",
+      "Mezcla a menudo. Las palabras que están una junto a otra parecen relacionadas aunque no lo estén.",
+      "Guarda las pistas para el último grupo: una pista vale más cuando solo quedan ocho palabras.",
+      "Calienta con un puzle de práctica antes del diario si te importa tu racha."
+    ]
   }
 }

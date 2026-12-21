@@ -12514,5 +12514,108 @@
       "penggantian teks ios",
       "cara membuat pintasan di iphone"
     ]
+  },
+  "daily-word-groups": {
+    "examples": [
+      {
+        "input": "APPLE · WHISK · NOTE · MANGO …",
+        "note": "NOTE, TEXT, HAND, dan SKETCH semuanya bisa diikuti BOOK — grup permainan kata biasanya yang terakhir ketahuan.",
+        "output": "Buah-buahan / Alat dapur / Kata sebelum BOOK"
+      },
+      {
+        "input": "Tebakan: BANANA, GRAPE, PEACH, BED",
+        "note": "BED sebenarnya segrup dengan CLASS, NEWS, dan LIVING sebelum ROOM. Satu pertukaran memperbaiki kedua grup.",
+        "output": "“Hampir — 3 kata ini segrup.”"
+      },
+      {
+        "input": "Petunjuk dipakai (−75 poin)",
+        "note": "GHOST, HONEST, HOUR, dan RHYME — klu-nya menunjuk ke triknya tanpa menyebut kata-katanya.",
+        "output": "“Ada huruf H yang tidak pernah terdengar”"
+      }
+    ],
+    "eyebrow": "Kuis Kata & Pembelajaran",
+    "faqs": [
+      {
+        "answer": "Setiap teka-teki menyembunyikan tiga grup berisi empat kata di antara dua belas kata. Kamu memilih empat kata dan mengirimnya; grup yang benar terkunci beserta kategorinya, dan empat kali salah mengakhiri ronde. Teka-teki harian baru datang setiap tengah malam UTC.",
+        "question": "Bagaimana cara kerja Grup Kata Harian?"
+      },
+      {
+        "answer": "Ya. Papan hariannya dihitung dari tanggal UTC, jadi setiap pemain melihat dua belas kata yang sama dengan urutan yang sama pada hari yang sama. Itulah yang membuat skor dan streak adil untuk dibandingkan.",
+        "question": "Apakah teka-teki hariannya sama untuk semua orang?"
+      },
+      {
+        "answer": "Petunjuk membuka klu ringan untuk satu grup yang belum terpecahkan — klu itu menunjuk ke idenya tanpa menyebut kata-katanya. Setiap petunjuk berbiaya 75 poin, dan kamu hanya bisa membuka paling banyak satu klu per grup.",
+        "question": "Apa yang terjadi kalau saya memakai petunjuk?"
+      },
+      {
+        "answer": "Tentu saja. Mode latihan membagikan teka-teki acak dari bank soal yang sama, yang ditulis manual, tanpa batas harian. Game latihan ikut terhitung sebagai game yang dimainkan, tetapi hanya teka-teki harian yang menggerakkan streak-mu.",
+        "question": "Bisakah saya bermain lebih dari satu teka-teki sehari?"
+      },
+      {
+        "answer": "Tidak. Streak, streak terbaik, catatan kemenangan, dan progres hari ini tersimpan di browser-mu. Gamenya gratis, berjalan di ponsel, dan tidak pernah memintamu mendaftar.",
+        "question": "Apakah saya perlu akun untuk menjaga streak?"
+      }
+    ],
+    "heading": "Grup Kata Harian",
+    "howToSteps": [
+      {
+        "detail": "Cari dulu keluarga kata yang jelas, baru trik ejaannya — huruf yang tidak dibaca, palindrom, atau kata-kata yang menempel pada kata pasangan yang sama.",
+        "title": "Amati semua dua belas kata"
+      },
+      {
+        "detail": "Ketuk empat kata, lalu tekan Kirim. Grup yang benar akan terkunci; tebakan yang salah memakan satu dari empat kesempatan salahmu.",
+        "title": "Pilih empat, lalu kirim"
+      },
+      {
+        "detail": "“3 kata ini segrup” artinya kamu tinggal satu pertukaran lagi. Acak papannya kalau tata letaknya mulai menyembunyikan pola dari matamu.",
+        "title": "Manfaatkan umpan baliknya"
+      },
+      {
+        "detail": "Selesaikan teka-teki harian untuk memperpanjang streak, salin hasilmu untuk dibagikan, lalu lanjutkan di mode latihan tanpa batas.",
+        "title": "Jaga streak-mu"
+      }
+    ],
+    "howToTitle": "Cara bermain Grup Kata Harian",
+    "intro": [
+      "Grup Kata Harian adalah teka-teki kata harian buatan kami sendiri, dirancang untuk menemani istirahat ngopi, bukan untuk menghabiskan semalaman. Setiap papan menampilkan dua belas kata yang diam-diam terbagi menjadi tiga grup berisi empat kata. Sebagian grup terasa akrab — buah tropis, misalnya — sementara yang lain bersembunyi di ejaannya sendiri, seperti kata-kata yang semuanya bisa mengikuti FIRE, atau kata dengan huruf K yang tidak dibaca.",
+      "Ketuk empat kata yang menurutmu segrup, lalu kirim. Kalau benar, grup itu terkunci dan kategorinya terbuka. Kalau tiga dari empat pilihanmu sudah tepat, game akan memberitahumu, karena petunjuk kecil itu sering menjadi pembeda antara teka-teki yang adil dan yang bikin frustrasi. Empat kali salah mengakhiri ronde, dan tombol petunjuk akan membuka klu ringan untuk satu grup dengan biaya 75 poin.",
+      "Teka-teki hariannya berganti setiap tengah malam UTC, jadi pemain di mana pun menyelesaikan papan yang sama pada hari yang sama dan hasilnya tetap bisa dibandingkan. Streak, streak terbaik, dan catatan kemenanganmu tersimpan di browser, dan progresmu tidak hilang meski tab ditutup. Setelah teka-teki hari ini selesai, mode latihan akan membagikan teka-teki baru dari bank soal yang sama, yang semuanya ditulis manual, selama yang kamu mau."
+    ],
+    "keywords": [
+      "grup kata harian",
+      "game mengelompokkan kata",
+      "teka-teki kata harian",
+      "game kategori kata",
+      "game tebak grup kata",
+      "game kata harian gratis"
+    ],
+    "metaDescription": "Main Grup Kata Harian gratis: 12 kata menyembunyikan 3 grup rahasia yang masing-masing berisi 4 kata. Temukan hubungan tersembunyinya sebelum kesempatan salahmu habis, jaga streak harianmu, lalu berlatih tanpa batas. Tanpa daftar akun.",
+    "metaTitle": "Grup Kata Harian — Game Teka-Teki Kata Harian Gratis | AllWordTools",
+    "name": "Grup Kata Harian",
+    "searchIntent": "Pemain ingin teka-teki kata harian gratis untuk mengelompokkan dua belas kata ke dalam tiga grup tersembunyi berisi empat kata, lengkap dengan petunjuk, streak harian, dan mode latihan tanpa batas, tanpa perlu membuat akun.",
+    "sections": [
+      {
+        "heading": "Apa yang membuat teka-teki grup kata jadi bagus",
+        "paragraphs": [
+          "Bagian tersulit dari menulis teka-teki seperti ini bukanlah mencari kategori — melainkan memastikan setiap kata hanya punya satu rumah. Kata seperti ORANGE bisa berarti buah atau warna, jadi kata itu tidak pernah muncul di papan yang memuat kedua ide tersebut. Setiap teka-teki di bank soal diperiksa dengan pertanyaan itu di kepala, lalu divalidasi dengan skrip untuk struktur, duplikasi, dan konsistensi ejaannya.",
+          "Kesulitannya datang dari racikannya, bukan dari trivia yang tidak dikenal orang. Papan yang khas memadukan dua kategori sehari-hari dengan satu grup permainan kata: kata-kata yang bisa mengikuti BUTTER, kata yang berakhiran NESS, atau palindrom yang terbaca sama dari belakang. Kategorinya menghindari ketergantungan pada budaya pop satu negara, jadi teka-tekinya tetap adil entah kamu bermain di Jakarta, Surabaya, atau Kuala Lumpur."
+        ]
+      },
+      {
+        "heading": "Skor, petunjuk, dan streak",
+        "paragraphs": [
+          "Teka-teki yang terselesaikan mulai dari 1.000 poin. Setiap kesalahan mengurangi 100, setiap petunjuk mengurangi 75, dan penyelesaian yang lambat memberi sedikit penalti waktu, dengan batas atas agar pemain yang hati-hati tidak dihukum karena berpikir. Kalah pun tetap memberi poin untuk setiap grup yang kamu temukan, dan layar hasil selalu menampilkan solusi lengkapnya — melihat bagaimana semuanya menyatu adalah separuh kesenangannya.",
+          "Semuanya berjalan di perangkatmu. Tidak ada akun, tidak ada server papan peringkat, dan tidak ada pelacakan tebakanmu; streak dan statistikmu tinggal di penyimpanan lokal browser. Tombol bagikan hanya menyalin kisi emoji kecil dari tebakanmu beserta skormu, siap ditempel ke obrolan mana pun."
+        ]
+      }
+    ],
+    "subheading": "Dua belas kata, tiga grup tersembunyi yang masing-masing berisi empat kata, dan hanya empat kali kesempatan salah. Semua orang mendapat teka-teki harian yang sama — temukan hubungannya, jaga streak-mu, dan bagikan hasilmu.",
+    "tips": [
+      "Temukan grup permainan kata lebih awal: uji apakah kata-kata sisa yang terasa aneh punya pasangan yang sama, seperti FIRE, BOOK, atau ROOM.",
+      "Kalau tiga kata jelas segrup, cari kata keempatnya di antara kata-kata yang sepertinya tidak cocok di mana pun.",
+      "Sering-seringlah mengacak. Kata yang bersebelahan terasa berhubungan, padahal sebenarnya tidak.",
+      "Simpan petunjuk untuk grup terakhir — sebuah klu jauh lebih berharga saat kata yang tersisa tinggal delapan.",
+      "Pemanasan dulu dengan teka-teki latihan sebelum yang harian, kalau streak-mu penting buatmu."
+    ]
   }
 }

@@ -39,6 +39,7 @@ import { WordCounterTool } from "@/components/tools/WordCounterTool";
 import { CaseConverter } from "@/components/tools/CaseConverter";
 import { FancyTextGenerator } from "@/components/tools/FancyTextGenerator";
 import { TextRepeater } from "@/components/tools/TextRepeater";
+import { DailyWordGroups } from "@/components/tools/DailyWordGroups";
 import { IphoneSymbols } from "@/components/tools/IphoneSymbols";
 import { IphoneEmoji } from "@/components/tools/IphoneEmoji";
 import { EmojiMeanings } from "@/components/tools/EmojiMeanings";
@@ -773,6 +774,8 @@ export function ToolPageView({
                 <CaseConverter />
               ) : slug === "fancy-text-generator" ? (
                 <FancyTextGenerator />
+              ) : slug === "daily-word-groups" ? (
+                <DailyWordGroups />
               ) : slug === "text-repeater" ? (
                 <TextRepeater />
               ) : slug === "iphone-symbols" ? (

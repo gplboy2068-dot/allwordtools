@@ -103,6 +103,7 @@ import {
   Radio,
   Hexagon,
   WandSparkles,
+  Group,
 } from "lucide-react";
 
 export type Tool = {
@@ -940,6 +941,14 @@ export const categories: Category[] = [
     icon: GraduationCap,
     tools: [
       {
+        slug: "daily-word-groups",
+        name: "Daily Word Groups",
+        description: "Our daily word puzzle: 12 words hide 3 secret groups of 4. Find the links before four mistakes end the round, keep your streak, then practise without limit.",
+        category: "word-quizzes",
+        isNew: true,
+        isTrending: true,
+      },
+      {
         slug: "vocabulary-quiz",
         name: "Vocabulary Quiz",
         description: "Test and grow your vocabulary with multiple-choice questions.",
@@ -1169,6 +1178,7 @@ export const toolIcons: Record<string, LucideIcon> = {
   "knight-name-generator": ShieldHalf,
   "vampire-name-generator": Skull,
   "robot-name-generator": Cpu,
+  "daily-word-groups": Group,
   "vocabulary-quiz": GraduationCap,
   "daily-word": CalendarDays,
   "word-of-the-day": Sunrise,

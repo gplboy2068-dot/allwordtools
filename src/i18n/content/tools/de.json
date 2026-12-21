@@ -12447,5 +12447,108 @@
       "omw kürzel iphone",
       "tastatur kürzel iphone erstellen"
     ]
+  },
+  "daily-word-groups": {
+    "examples": [
+      {
+        "input": "APPLE · WHISK · NOTE · MANGO …",
+        "note": "NOTE, TEXT, HAND und SKETCH stehen alle vor BOOK — die Wortspiel-Gruppe fällt meistens als Letzte.",
+        "output": "Früchte / Küchenhelfer / Wörter vor BOOK"
+      },
+      {
+        "input": "Versuch: BANANA, GRAPE, PEACH, BED",
+        "note": "BED gehört zu CLASS, NEWS und LIVING vor ROOM. Ein einziger Tausch bringt beide Gruppen in Ordnung.",
+        "output": "„Knapp daneben — 3 davon gehören zusammen.“"
+      },
+      {
+        "input": "Hinweis genutzt (−75 Punkte)",
+        "note": "GHOST, HONEST, HOUR und RHYME — der Hinweis zeigt auf den Trick, ohne die Wörter zu verraten.",
+        "output": "„Da ist ein H, das man nie hört“"
+      }
+    ],
+    "eyebrow": "Wortquiz & Lernen",
+    "faqs": [
+      {
+        "answer": "Jedes Rätsel versteckt drei Vierergruppen unter zwölf Wörtern. Du wählst vier Wörter aus und reichst sie ein; richtige Gruppen werden samt Kategorie festgesetzt, und nach vier Fehlern ist die Runde vorbei. Um Mitternacht UTC kommt ein neues Tagesrätsel.",
+        "question": "Wie funktionieren Tägliche Wortgruppen?"
+      },
+      {
+        "answer": "Ja. Das Tagesbrett ergibt sich aus dem UTC-Datum, also sieht jede Spielerin und jeder Spieler am selben Tag dieselben zwölf Wörter in derselben Reihenfolge. So bleiben Punkte und Serien fair vergleichbar.",
+        "question": "Ist das Tagesrätsel für alle gleich?"
+      },
+      {
+        "answer": "Ein Hinweis zeigt dir einen sanften Tipp zu einer noch ungelösten Gruppe — er deutet die Idee an, ohne die Wörter zu nennen. Jeder Hinweis kostet 75 Punkte, und pro Gruppe kannst du höchstens einen Tipp aufdecken.",
+        "question": "Was passiert, wenn ich einen Hinweis nutze?"
+      },
+      {
+        "answer": "Auf jeden Fall. Der Übungsmodus teilt zufällige Rätsel aus derselben handgeschriebenen Sammlung aus, ganz ohne Tageslimit. Übungsspiele zählen zu deinen gespielten Spielen, aber nur das Tagesrätsel bewegt deine Serie.",
+        "question": "Kann ich mehr als ein Rätsel am Tag spielen?"
+      },
+      {
+        "answer": "Nein. Deine Serie, deine beste Serie, deine Siege und dein Fortschritt von heute werden in deinem Browser gespeichert. Das Spiel ist kostenlos, läuft auf dem Handy und fragt dich nie nach einer Registrierung.",
+        "question": "Brauche ich ein Konto, um meine Serie zu behalten?"
+      }
+    ],
+    "heading": "Tägliche Wortgruppen",
+    "howToSteps": [
+      {
+        "detail": "Suche zuerst nach offensichtlichen Familien, dann nach Schreibtricks — stummen Buchstaben, Palindromen oder Wörtern, die sich alle an dasselbe Partnerwort hängen.",
+        "title": "Alle zwölf Wörter überfliegen"
+      },
+      {
+        "detail": "Tippe vier Wörter an und drücke auf Einreichen. Eine richtige Gruppe wird festgesetzt; ein falscher Versuch kostet dich einen deiner vier Fehler.",
+        "title": "Vier auswählen und einreichen"
+      },
+      {
+        "detail": "„3 davon gehören zusammen“ heißt: Ein einziger Tausch trennt dich von der Lösung. Mische das Brett neu, wenn die Anordnung anfängt, Muster vor dir zu verstecken.",
+        "title": "Die Rückmeldung nutzen"
+      },
+      {
+        "detail": "Löse das Tagesrätsel, um deine Serie zu verlängern, kopiere dein Ergebnis zum Teilen und spiele im unbegrenzten Übungsmodus weiter.",
+        "title": "Die Serie schützen"
+      }
+    ],
+    "howToTitle": "So spielst du Tägliche Wortgruppen",
+    "intro": [
+      "Tägliche Wortgruppen ist unser eigenes tägliches Worträtsel, gemacht für eine Kaffeepause statt für einen ganzen Abend. Jedes Brett zeigt zwölf Wörter, die heimlich zu drei Vierergruppen gehören. Manche Gruppen sind freundlich und naheliegend — tropische Früchte zum Beispiel —, andere verstecken sich in der Schreibweise selbst, etwa Wörter, die alle auf FIRE folgen können, oder Wörter mit einem stummen K.",
+      "Tippe vier Wörter an, die deiner Meinung nach zusammengehören, und reiche sie ein. Liegst du richtig, wird die Gruppe festgesetzt und ihre Kategorie enthüllt. Waren drei deiner vier Wörter richtig, sagt dir das Spiel auch das, denn genau dieser kleine Tipp ist oft der Unterschied zwischen einem fairen und einem frustrierenden Rätsel. Vier Fehler beenden die Runde, und ein Hinweis-Button zeigt dir für 75 Punkte einen sanften Tipp zu einer Gruppe.",
+      "Das Tagesrätsel wechselt um Mitternacht UTC, also lösen Spielerinnen und Spieler überall am selben Tag dasselbe Brett und die Ergebnisse bleiben vergleichbar. Deine Serie, deine beste Serie und deine Siege werden in deinem Browser gespeichert, und dein Fortschritt übersteht auch einen geschlossenen Tab. Ist das Rätsel von heute geschafft, teilt der Übungsmodus so lange frische Rätsel aus derselben handgeschriebenen Sammlung aus, wie du magst."
+    ],
+    "keywords": [
+      "tägliche Wortgruppen",
+      "Wörter gruppieren Spiel",
+      "tägliches Worträtsel",
+      "Wortgruppen Rätsel",
+      "Wortkategorien Spiel",
+      "kostenloses tägliches Wortspiel"
+    ],
+    "metaDescription": "Spiele Tägliche Wortgruppen kostenlos: 12 Wörter verstecken 3 geheime Vierergruppen. Finde die versteckten Verbindungen, bevor dir die Fehler ausgehen, halte deine Tagesserie und übe ohne Limit. Keine Registrierung.",
+    "metaTitle": "Tägliche Wortgruppen — Kostenloses tägliches Worträtsel | AllWordTools",
+    "name": "Tägliche Wortgruppen",
+    "searchIntent": "Spielerinnen und Spieler wollen ein kostenloses tägliches Worträtsel, bei dem sie zwölf Wörter in drei versteckte Vierergruppen sortieren — mit Hinweisen, Tagesserie und unbegrenztem Üben, ohne ein Konto anzulegen.",
+    "sections": [
+      {
+        "heading": "Was ein gutes Gruppenrätsel ausmacht",
+        "paragraphs": [
+          "Das Schwierige an diesen Rätseln ist nicht, Kategorien zu finden — sondern sicherzustellen, dass jedes Wort genau ein Zuhause hat. Ein Wort wie ORANGE kann eine Frucht oder eine Farbe sein, also taucht es nie auf einem Brett auf, das beide Ideen enthält. Jedes Rätsel in der Sammlung wurde mit genau dieser Frage im Kopf geprüft und danach per Skript auf Struktur, Doppelungen und einheitliche Schreibweise kontrolliert.",
+          "Die Schwierigkeit kommt aus der Mischung, nicht aus obskurem Triviawissen. Ein typisches Brett verbindet zwei Alltagskategorien mit einer Wortspiel-Gruppe: Wörter, die auf BUTTER folgen können, Wörter, die auf NESS enden, oder Palindrome, die sich rückwärts gleich lesen. Die Kategorien stützen sich nicht auf die Popkultur eines einzelnen Landes, also bleibt das Rätsel fair, ob du in Mumbai, Manchester oder Melbourne spielst."
+        ]
+      },
+      {
+        "heading": "Punkte, Hinweise und Serien",
+        "paragraphs": [
+          "Ein gelöstes Rätsel startet bei 1.000 Punkten. Jeder Fehler kostet 100, jeder Hinweis 75, und eine langsame Lösung gibt eine kleine Zeitstrafe zurück, gedeckelt, damit sorgfältige Spielerinnen und Spieler nicht fürs Nachdenken bestraft werden. Auch beim Verlieren gibt es Punkte für jede gefundene Gruppe, und der Ergebnisbildschirm zeigt immer die vollständige Lösung — zu sehen, wie alles zusammenpasste, ist die halbe Freude.",
+          "Alles läuft auf deinem Gerät. Es gibt kein Konto, keinen Ranglisten-Server und kein Tracking deiner Versuche; deine Serie und deine Statistiken leben im lokalen Speicher deines Browsers. Der Teilen-Button kopiert einfach ein kleines Emoji-Raster deiner Versuche samt Punktzahl, bereit zum Einfügen in jeden Chat."
+        ]
+      }
+    ],
+    "subheading": "Zwölf Wörter, drei versteckte Vierergruppen und nur vier Fehler sind erlaubt. Alle bekommen dasselbe Tagesrätsel — finde die Verbindungen, schütze deine Serie und teile dein Ergebnis.",
+    "tips": [
+      "Finde die Wortspiel-Gruppe früh: Prüfe, ob seltsame übrige Wörter ein Partnerwort teilen, etwa FIRE, BOOK oder ROOM.",
+      "Wenn drei Wörter klar zusammengehören, suche das vierte unter den Wörtern, die scheinbar nirgends hingehören.",
+      "Mische oft. Wörter, die nebeneinander stehen, fühlen sich verwandt an, auch wenn sie es nicht sind.",
+      "Heb dir Hinweise für die letzte Gruppe auf — ein Tipp ist mehr wert, wenn nur noch acht Wörter übrig sind.",
+      "Wärme dich mit einem Übungsrätsel auf, bevor du das Tagesrätsel angehst, falls dir deine Serie wichtig ist."
+    ]
   }
 }

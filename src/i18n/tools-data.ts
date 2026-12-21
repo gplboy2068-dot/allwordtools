@@ -151,6 +151,15 @@ export const TOOL_NAMES_TRANSLATIONS: Record<string, Record<string, LocalizedToo
     id: { name: "Penggantian Teks iPhone", description: "Buat daftar pintasan penggantian teks iPhone Anda — frasa dan pintasan siap disalin ke pengaturan Keyboard iOS." },
     ru: { name: "Замена текста на iPhone", description: "Создайте список сокращений замены текста на iPhone — фразы и сокращения, готовые к копированию в настройки клавиатуры iOS." },
   },
+  "daily-word-groups": {
+    hi: { name: "दैनिक शब्द समूह", description: "मुफ़्त दैनिक पहेली में बारह शब्दों के बीच चार-चार के तीन छिपे समूह खोजिए, साथ में संकेत, स्ट्रीक और असीमित अभ्यास।" },
+    es: { name: "Grupos de Palabras del Día", description: "Encuentra los tres grupos ocultos de cuatro entre doce palabras en un puzle diario gratuito, con pistas, racha y práctica ilimitada." },
+    de: { name: "Tägliche Wortgruppen", description: "Sortiere 12 Wörter in 3 versteckte Vierergruppen, bevor dir die vier Fehler ausgehen — mit Hinweisen, Tagesserie und unbegrenztem Üben." },
+    ar: { name: "مجموعات الكلمات اليومية", description: "رتّب 12 كلمة في 3 مجموعات مخفية من 4 كلمات قبل أن تنفد أخطاؤك الأربعة، مع تلميحات وسلسلة يومية وتدريب غير محدود." },
+    pt: { name: "Grupos de Palavras do Dia", description: "Encontre os três grupos ocultos de quatro entre doze palavras no desafio diário grátis, com dicas, sequência e prática ilimitada." },
+    id: { name: "Grup Kata Harian", description: "Temukan tiga grup tersembunyi berisi empat kata di antara dua belas kata dalam teka-teki harian gratis, lengkap dengan petunjuk, streak, dan latihan tanpa batas." },
+    ru: { name: "Группы слов дня", description: "Найдите три скрытые группы по четыре слова среди двенадцати в бесплатной головоломке дня — с подсказками, серией и безлимитной тренировкой." },
+  },
   "text-repeater": {
     hi: { name: "टेक्स्ट रिपीटर", description: "किसी भी टेक्स्ट, शब्द या इमोजी को 10,000 बार तक दोहराएं — WhatsApp संदेशों, जोर देने और टेस्टिंग के लिए।" },
     es: { name: "Repetidor de Texto", description: "Repite cualquier texto, palabra o emoji hasta 10.000 veces — para mensajes de WhatsApp, énfasis y pruebas." },

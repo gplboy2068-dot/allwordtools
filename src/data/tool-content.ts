@@ -38,6 +38,107 @@ export type ToolContent = {
 };
 
 export const toolContent: Record<string, ToolContent> = {
+  "daily-word-groups": {
+    slug: "daily-word-groups",
+    metaTitle: "Daily Word Groups — Free Daily Word Puzzle Game | AllWordTools",
+    metaDescription: "Play Daily Word Groups free: 12 words hide 3 secret groups of 4. Find the hidden links before you run out of mistakes, keep your daily streak, then practise without limit. No sign-up.",
+    eyebrow: "Word Quizzes & Learning",
+    heading: "Daily Word Groups",
+    subheading: "Twelve words, three hidden groups of four, and only four mistakes allowed. Everyone gets the same daily puzzle — find the links, protect your streak, and share your result.",
+    updated: "December 21, 2026",
+    readingMinutes: 4,
+    quickAnswer: "Daily Word Groups is a free daily word puzzle on AllWordTools. Twelve words hide three secret groups of four; you pick four words that belong together and submit them, with four mistakes allowed. The daily board is the same for everyone, and practice mode is unlimited.",
+    intro: [
+      "Daily Word Groups is our own daily word puzzle, built for a coffee break rather than a whole evening. Each board shows twelve words that secretly belong to three groups of four. Some groups are friendly — tropical fruits, say — while others hide in the spelling itself, like words that can all follow FIRE, or words with a silent K.",
+      "Tap four words you believe belong together and submit them. If you're right, the group locks in with its category revealed. If three of your four were correct, the game tells you so, because that single clue is often the difference between a fair puzzle and a frustrating one. Four mistakes end the round, and a hint button will reveal a gentle clue for one group at the cost of 75 points.",
+      "The daily puzzle changes at midnight UTC, so players everywhere solve the same board on the same day and results stay comparable. Your streak, best streak and win record are saved in your browser, and progress survives a closed tab. When today's puzzle is done, practice mode deals fresh puzzles from the same hand-written bank for as long as you like.",
+    ],
+    howToTitle: "How to play Daily Word Groups",
+    howToSteps: [
+      {
+        title: "Scan all twelve words",
+        detail: "Look for obvious families first, then for spelling tricks — silent letters, palindromes, or words that join onto the same partner word.",
+      },
+      {
+        title: "Pick four and submit",
+        detail: "Tap four words, then press Submit. A correct group locks in; a wrong guess costs one of your four mistakes.",
+      },
+      {
+        title: "Use the feedback",
+        detail: "\"3 of these belong together\" means you're one swap away. Shuffle the board when the layout starts hiding patterns from you.",
+      },
+      {
+        title: "Protect the streak",
+        detail: "Solve the daily puzzle to extend your streak, copy your result to share it, then keep going in unlimited practice mode.",
+      },
+    ],
+    sections: [
+      {
+        heading: "What makes a good groups puzzle",
+        paragraphs: [
+          "The hard part of writing these puzzles isn't finding categories — it's making sure every word has exactly one home. A word like ORANGE can be a fruit or a colour, so it never appears on a board that contains both ideas. Every puzzle in the bank was checked with that question in mind, then validated by script for structure, duplicates and spelling consistency.",
+          "Difficulty comes from the mix, not from obscure trivia. A typical board pairs two everyday categories with one wordplay group: words that can follow BUTTER, words ending in NESS, or palindromes that read the same backwards. The categories avoid leaning on any one country's pop culture, so the puzzle stays fair whether you play in Mumbai, Manchester or Melbourne.",
+        ],
+      },
+      {
+        heading: "Scoring, hints and streaks",
+        paragraphs: [
+          "A solved puzzle starts at 1,000 points. Each mistake costs 100, each hint costs 75, and a slow solve gives back a little time penalty, capped so careful players aren't punished for thinking. Losing still earns points for every group you found, and the results screen always shows the full solution — seeing how it fit together is half the pleasure.",
+          "Everything runs on your device. There's no account, no leaderboard server and no tracking of your guesses; your streak and statistics live in your browser's local storage. The share button simply copies a small emoji grid of your guesses plus your score, ready to paste into any chat.",
+        ],
+      },
+    ],
+    examples: [
+      {
+        input: "APPLE · WHISK · NOTE · MANGO …",
+        output: "Fruits / Kitchen tools / Words before BOOK",
+        note: "NOTE, TEXT, HAND and SKETCH all take BOOK after them — the wordplay group is usually the last to fall.",
+      },
+      {
+        input: "Guess: BANANA, GRAPE, PEACH, BED",
+        output: "\"Close — 3 of these belong together.\"",
+        note: "BED belongs with CLASS, NEWS and LIVING before ROOM. One swap fixes both groups.",
+      },
+      {
+        input: "Hint used (−75 points)",
+        output: "\"There is an H you never hear\"",
+        note: "GHOST, HONEST, HOUR and RHYME — the clue points at the trick without naming the words.",
+      },
+    ],
+    tips: [
+      "Find the wordplay group early: test whether odd leftover words share a partner, like FIRE, BOOK or ROOM.",
+      "When three words clearly belong together, look for the fourth among the words that seem to belong nowhere.",
+      "Shuffle often. Words that sit side by side feel related even when they aren't.",
+      "Save hints for the final group — a clue is worth more when only eight words remain.",
+      "Warm up with a practice puzzle before the daily one if your streak matters to you.",
+    ],
+    faqs: [
+      {
+        question: "How does Daily Word Groups work?",
+        answer: "Each puzzle hides three groups of four among twelve words. You pick four words and submit them; correct groups lock in with their category, and four mistakes end the round. A new daily puzzle arrives at midnight UTC.",
+      },
+      {
+        question: "Is the daily puzzle the same for everyone?",
+        answer: "Yes. The daily board is worked out from the UTC date, so every player sees the same twelve words in the same order on the same day. That makes scores and streaks fair to compare.",
+      },
+      {
+        question: "What happens if I use a hint?",
+        answer: "A hint reveals a gentle clue for one unsolved group — it points at the idea without naming the words. Each hint costs 75 points, and you can reveal at most one clue per group.",
+      },
+      {
+        question: "Can I play more than one puzzle a day?",
+        answer: "Absolutely. Practice mode deals random puzzles from the same hand-written bank, with no daily limit. Practice games count toward your games played, but only the daily puzzle moves your streak.",
+      },
+      {
+        question: "Do I need an account to keep my streak?",
+        answer: "No. Your streak, best streak, win record and today's progress are saved in your browser. The game is free, works on phones, and never asks you to sign up.",
+      },
+    ],
+    related: ["vocabulary-quiz", "spelling-quiz", "word-of-the-day", "anagram-solver"],
+    imagePrompts: [
+      "Warm cream paper board with twelve letter tiles, three groups highlighted in honey amber, sage and ink navy, editorial illustration",
+    ],
+  },
   "iphone-symbols": {
     slug: "iphone-symbols",
     metaTitle: "iPhone Symbols — Copy & Paste Symbols for iPhone | AllWordTools",
