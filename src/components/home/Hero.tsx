@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { Search, Sparkles, TrendingUp } from "lucide-react";
-import heroImage from "@/assets/hero-word-tools.jpg";
+import heroImage640 from "@/assets/hero-word-tools-640.webp";
+import heroImage960 from "@/assets/hero-word-tools-960.webp";
+import heroImage1280 from "@/assets/hero-word-tools-1280.webp";
 import { Button } from "@/components/ui/button";
 import { trendingSearches } from "@/data/tools";
 import { useI18n } from "@/i18n/I18nProvider";
@@ -94,11 +96,16 @@ export function Hero() {
 
         <div className="relative">
           <div className="absolute -inset-4 -z-10 rounded-[2rem] gradient-honey opacity-20 blur-2xl" />
+          {/* WebP srcset: the column is 592px on desktop and full-width
+              below lg, so phones get 640w and retina screens 1280w
+              instead of the old 1600x1200 / 210 KiB JPEG. */}
           <img
-            src={heroImage}
+            src={heroImage960}
+            srcSet={`${heroImage640} 640w, ${heroImage960} 960w, ${heroImage1280} 1280w`}
+            sizes="(max-width: 1023px) calc(100vw - 2rem), 592px"
             alt="Illustration of letter tiles, a dictionary and a magnifying glass representing word tools"
-            width={1600}
-            height={1200}
+            width={960}
+            height={720}
             loading="eager"
             fetchPriority="high"
             className="animate-float rounded-[1.75rem] border border-border/60 shadow-lift"

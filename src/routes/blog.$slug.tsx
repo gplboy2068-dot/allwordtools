@@ -216,7 +216,7 @@ export function BlogPostView({ slug }: { slug: string }) {
           {post.image && (
             <figure className="my-10 overflow-hidden rounded-2xl border border-border/70 shadow-soft">
               <img
-                src={post.image}
+                src={post.image.replace(/\.jpg$/, ".webp")}
                 alt={post.title}
                 className="w-full aspect-[16/9] object-cover object-top"
                 loading="eager"

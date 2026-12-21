@@ -68,7 +68,7 @@ function PostCard({
       {post.image && (
         <div className="overflow-hidden border-b border-border/50">
           <img
-            src={post.image}
+            src={post.image.replace(/\.jpg$/, ".webp")}
             alt={post.title}
             className="w-full aspect-[16/9] object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
             loading="lazy"
